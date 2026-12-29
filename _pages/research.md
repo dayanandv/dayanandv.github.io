@@ -38,11 +38,14 @@ permalink: /research/
 <h2>Prospective Students &amp; Collaborators</h2>
 <p>Motivated B.Tech, M.Tech, and Ph.D. students — as well as academic and interdisciplinary collaborators — interested in social network analysis, network science, graph representation learning, or graph-based security analytics are welcome to get in touch.</p>
 <ul>
-<li><strong>Students:</strong> Prepare a brief CV, current program/semester, relevant coursework or programming experience (Python, PyTorch, NetworkX), and the research area that interests you.</li>
+<li><strong>Students:</strong> Prepare a brief CV, current program/semester, relevant coursework or programming experience (Python, PyTorch Geometric, NetworkX), and the research area that interests you.</li>
 <li><strong>Collaborators:</strong> Reach out with a concise problem overview, dataset or methodological context, and proposed scope of collaboration.</li>
 </ul>
+{% if site.email_masked and site.email_masked != "" %}
+<p><strong>Email:</strong> <code>{{ site.email_masked }}</code></p>
+{% endif %}
 <div class="pub-actions" style="margin-top: var(--space-4);" markdown="0">
-<a href="{{ site.links.amrita }}" target="_blank" rel="noopener noreferrer" class="btn-pill btn-doi">Official Amrita Profile</a>
+<a href="{{ site.links.amrita }}" target="_blank" rel="noopener noreferrer" class="btn-pill btn-doi">University Profile</a>
 <a href="{{ site.links.linkedin }}" target="_blank" rel="noopener noreferrer" class="btn-pill btn-bib">Connect on LinkedIn</a>
 </div>
 </div>

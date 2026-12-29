@@ -11,8 +11,8 @@
     <div>
       <h2 class="footer-heading">Connect</h2>
       <p>
-        {% if site.email and site.email != "" %}<a href="mailto:{{ site.email }}">{% include icon.html name="envelope" %} {{ site.email }}</a><br>{% endif %}
-        {% if site.links.amrita and site.links.amrita != "" %}<a href="{{ site.links.amrita }}" target="_blank" rel="noopener noreferrer">{% include icon.html name="house" %} Official Amrita Profile</a><br>{% endif %}
+        {% if site.email_masked and site.email_masked != "" %}<span>{% include icon.html name="envelope" %} {{ site.email_masked }}</span><br>{% endif %}
+        {% if site.links.amrita and site.links.amrita != "" %}<a href="{{ site.links.amrita }}" target="_blank" rel="noopener noreferrer">{% include icon.html name="house" %} University Profile</a><br>{% endif %}
         {% if site.links.linkedin and site.links.linkedin != "" %}<a href="{{ site.links.linkedin }}" target="_blank" rel="noopener noreferrer">{% include icon.html name="linkedin" %} LinkedIn</a><br>{% endif %}
         {% if site.links.github and site.links.github != "" %}<a href="{{ site.links.github }}" target="_blank" rel="noopener noreferrer">{% include icon.html name="github" %} GitHub</a><br>{% endif %}
       </p>

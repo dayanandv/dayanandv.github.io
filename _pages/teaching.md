@@ -6,6 +6,8 @@ permalink: /teaching/
 
 # Teaching
 
+<p class="text-muted">Undergraduate and postgraduate courses taught in the Department of Computer Science and Engineering, Amrita School of Computing, Coimbatore (Amrita Vishwa Vidyapeetham).</p>
+
 {% if site.data.teaching.size > 0 %}
 <div class="section-card" markdown="0">
 <ul class="teaching-list">
@@ -19,6 +21,6 @@ permalink: /teaching/
 </div>
 {% else %}
 <div class="section-card">
-<p>Teaching undergraduate and postgraduate courses in the Department of Computer Science and Engineering at the Amrita School of Engineering, Coimbatore (Amrita Vishwa Vidyapeetham). Course syllabi, current academic-year offerings, and instructional resources are shared through the university academic portal and <a href="{{ site.links.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+<p>Course offerings and instructional resources are shared through the university academic portal and <a href="{{ site.links.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
 </div>
 {% endif %}

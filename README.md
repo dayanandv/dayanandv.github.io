@@ -17,10 +17,10 @@ Built on [`sbryngelson/academic-website-template`](https://github.com/sbryngelso
 ## How to Update Content
 - **Add or verify publications (`assets/ref.bib`):** Add verified co-authors, volume/pages, and DOIs directly in `assets/ref.bib`. Add `selected={true}` to feature a paper on the Home page.
 - **Add courses, talks, students, awards, or grants:** Uncomment and fill in entries inside `_data/teaching.yml`, `_data/talks.yml`, `_data/team_members.yml`, `_data/alumni.yml`, `_data/awards.yml`, or `_data/grants.yml`.
-- **Add your portrait photo or CV PDF:**
-  - Place your portrait at `images/headshot.jpg` and set `photo: headshot.jpg` in `_config.yml`.
+- **Portrait photo & CV PDF:**
+  - Portrait photo is stored at `images/headshot.jpg` (`photo: headshot.jpg` in `_config.yml`).
   - Place your CV at `papers/cv.pdf` and set `cv: "papers/cv.pdf"` under `links:` in `_config.yml`.
-- **Privacy note:** `email` is intentionally left blank in `_config.yml` to prevent email scraping.
+- **Privacy note:** `email` is kept blank so no raw `mailto:` link is emitted; the human-readable masked contact string is configured via `email_masked` in `_config.yml`.
 
 ## Deployment (GitHub Actions)
 This site uses `jekyll-scholar`, which requires **GitHub Actions** rather than GitHub's legacy branch builder:
@@ -31,5 +31,5 @@ This site uses `jekyll-scholar`, which requires **GitHub Actions** rather than G
 Add a `CNAME` file in the repo root with your domain, configure DNS (`A` records for apex or `CNAME` to `dayanandv.github.io` for subdomains), and enable **Enforce HTTPS** in **Settings → Pages**.
 
 ## Keeping `amrita.edu/faculty/v-dayanand/` in Sync
-- Mirror new publications between `assets/ref.bib` and the official Amrita faculty directory.
+- Mirror new publications between `assets/ref.bib` and your University Profile.
 - Keep designation, department title, and generic prior industry wording aligned across both pages.

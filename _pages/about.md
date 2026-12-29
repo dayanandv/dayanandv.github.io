@@ -12,6 +12,9 @@ permalink: /about/
 <div>
 <h2 class="pi-name">{{ site.name }}</h2>
 <p style="font-style: italic; color: var(--text-secondary);">{{ site.title }}, {{ site.institution }}</p>
+{% if site.email_masked and site.email_masked != "" %}
+<p style="font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; color: var(--text-muted); margin-bottom: var(--space-3);">{% include icon.html name="envelope" %} {{ site.email_masked }}</p>
+{% endif %}
 <div class="pi-links">
 {% if site.email and site.email != "" %}<a href="mailto:{{ site.email }}" class="icon-link" title="Email" aria-label="Email">{% include icon.html name="envelope" %}</a>{% endif %}
 {% if site.links.cv and site.links.cv != "" %}<a href="{{ site.links.cv | prepend: '/' | relative_url }}" class="icon-link" title="CV" aria-label="CV">{% include icon.html name="cv" %}</a>{% endif %}
@@ -19,7 +22,7 @@ permalink: /about/
 {% if site.links.linkedin and site.links.linkedin != "" %}<a href="{{ site.links.linkedin }}" target="_blank" rel="noopener noreferrer" class="icon-link" title="LinkedIn" aria-label="LinkedIn">{% include icon.html name="linkedin" %}</a>{% endif %}
 {% if site.links.researchgate and site.links.researchgate != "" %}<a href="{{ site.links.researchgate }}" target="_blank" rel="noopener noreferrer" class="icon-link" title="ResearchGate" aria-label="ResearchGate">{% include icon.html name="researchgate" %}</a>{% endif %}
 {% if site.links.github and site.links.github != "" %}<a href="{{ site.links.github }}" target="_blank" rel="noopener noreferrer" class="icon-link" title="GitHub" aria-label="GitHub">{% include icon.html name="github" %}</a>{% endif %}
-{% if site.links.amrita and site.links.amrita != "" %}<a href="{{ site.links.amrita }}" target="_blank" rel="noopener noreferrer" class="icon-link" title="Official Amrita Profile" aria-label="Official Amrita Profile">{% include icon.html name="house" %}</a>{% endif %}
+{% if site.links.amrita and site.links.amrita != "" %}<a href="{{ site.links.amrita }}" target="_blank" rel="noopener noreferrer" class="icon-link" title="University Profile" aria-label="University Profile">{% include icon.html name="house" %}</a>{% endif %}
 </div>
 </div>
 </div>
@@ -27,7 +30,7 @@ permalink: /about/
 
 <div class="section-card">
 <h2>Biography</h2>
-<p>Dr. Dayanand V. is an Assistant Professor (Sr. Grd.) in the Department of Computer Science and Engineering at the Amrita School of Engineering, Coimbatore (Amrita Vishwa Vidyapeetham). His research spans social network analysis, network science, graph analytics, deep learning on graphs, and machine learning — with particular focus on information diffusion in dynamic social networks, graph-based adversarial security analytics, and applied AI for health and ecology.</p>
+<p>Dr. Dayanand V. is an Assistant Professor (Sr. Grd.) in the Department of Computer Science and Engineering at the Amrita School of Computing, Coimbatore (Amrita Vishwa Vidyapeetham). His research spans social network analysis, network science, graph analytics, deep learning on graphs, and machine learning — with particular focus on information diffusion in dynamic social networks, graph-based adversarial security analytics, and applied AI for health and ecology.</p>
 <p>He also brings prior industry experience into classroom instruction, systems-oriented research, and advising undergraduate and postgraduate students.</p>
 </div>
 

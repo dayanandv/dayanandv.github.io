@@ -5,7 +5,7 @@ permalink: /
 ---
 
 <h1 class="home-hero">{{ site.name }}</h1>
-<p class="home-hero-sub">{{ site.title }} · Department of Computer Science and Engineering, Amrita School of Engineering, Coimbatore (Amrita Vishwa Vidyapeetham)</p>
+<p class="home-hero-sub">{{ site.title }} · Department of Computer Science and Engineering, Amrita School of Computing, Coimbatore (Amrita Vishwa Vidyapeetham)</p>
 
 <div class="chip-container" markdown="0">
 <a href="{{ '/research/' | relative_url }}" class="chip">Social Network Analysis</a>
@@ -29,4 +29,4 @@ My research investigates the structure, evolution, and dynamics of complex netwo
 
 ## About
 
-Dr. Dayanand V. is an Assistant Professor (Sr. Grd.) in the Department of Computer Science and Engineering at the Amrita School of Engineering, Coimbatore (Amrita Vishwa Vidyapeetham). He holds a Ph.D. in Computer Science and Engineering, an M.Tech in Computer Science and Engineering from Amrita Vishwa Vidyapeetham, and a B.Tech in Computer Science and Engineering from Government Engineering College, Sreekrishnapuram. Alongside his academic career, he brings prior industry experience to teaching, research, and student mentorship.
+Dr. Dayanand V. is an Assistant Professor (Sr. Grd.) in the Department of Computer Science and Engineering at the Amrita School of Computing, Coimbatore (Amrita Vishwa Vidyapeetham). He holds a Ph.D. and an M.Tech in Computer Science and Engineering from Amrita Vishwa Vidyapeetham, and a B.Tech in Computer Science and Engineering from Government Engineering College, Sreekrishnapuram. Alongside his academic career, he brings prior industry experience to teaching, research, and student mentorship.

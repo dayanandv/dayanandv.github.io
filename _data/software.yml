@@ -1,13 +1,12 @@
 # Research software, code repositories, and public datasets shown on the Software page.
-# Each entry needs: name, description
-# Optional: authors, website, repo, docs, paper
 
-- name: Zenodo Subreddit Dataset (4,000+ Subreddits)
+- name: Comprehensive Dataset of Over 4,000 Subreddits Across 13 Categories
+  authors: Dayanand V., Pranav Deepak, Arjhun Sreedar
+  website: https://doi.org/10.5281/zenodo.13343578
   description: >-
-    A curated dataset spanning more than 4,000 Reddit communities (2024) supporting
-    empirical research on social network structure, community dynamics, and
-    information diffusion in online social networks.
-  # TODO: Add verified Zenodo DOI URL under `website:` once confirmed.
+    A curated Zenodo dataset (2024) spanning more than 4,000 Reddit communities
+    across 13 categories, supporting empirical research on social network structure,
+    community classification, and information diffusion in online social networks.
 
 - name: GitHub Research & Teaching Repositories
   repo: https://github.com/dayanandv

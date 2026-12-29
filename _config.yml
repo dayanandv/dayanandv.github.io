@@ -3,11 +3,12 @@
 # ============================================================
 name: "Dr. Dayanand V."
 title: "Assistant Professor (Sr. Grd.)"
-institution: "Department of Computer Science and Engineering, Amrita School of Engineering, Coimbatore (Amrita Vishwa Vidyapeetham)"
-# Intentionally left blank to avoid exposing email addresses to scrapers.
+institution: "Department of Computer Science and Engineering, Amrita School of Computing, Coimbatore (Amrita Vishwa Vidyapeetham)"
+# Keep raw email blank to avoid exposing mailto: links to scrapers;
+# display masked contact address via email_masked instead.
 email: ""
-# Replace with your portrait in images/ (e.g., headshot.jpg) when ready.
-photo: avatar-dv.svg
+email_masked: "v_dayanand at cb dot amrita dot edu"
+photo: headshot.jpg
 
 # ============================================================
 # STEP 2: Academic & Professional Links
@@ -28,7 +29,7 @@ links:
 accent_color: "#1a7a6d"      # Deep editorial teal (light & dark variants derived automatically)
 dark_mode: true
 math: false
-description: "Academic webpage of Dr. Dayanand V., Assistant Professor (Sr. Grd.), Department of Computer Science and Engineering, Amrita School of Engineering, Coimbatore (Amrita Vishwa Vidyapeetham)."
+description: "Academic webpage of Dr. Dayanand V., Assistant Professor (Sr. Grd.), Department of Computer Science and Engineering, Amrita School of Computing, Coimbatore (Amrita Vishwa Vidyapeetham)."
 
 # Filled automatically by .github/workflows/deploy.yml from GitHub Pages settings
 url: "https://dayanandv.github.io"
