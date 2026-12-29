@@ -693,16 +693,9 @@ code {
 /* Overview Grid */
 .overview-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
   gap: 1.25rem;
   align-items: start;
-}
-
-.overview-primary,
-.overview-secondary {
-  display: flex;
-  flex-direction: column;
-  gap: 1.25rem;
 }
 
 /* Education Timeline */
@@ -1127,16 +1120,11 @@ code {
 .advising-cta {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: 0.45rem;
+  align-items: stretch;
+  gap: 0.55rem;
   flex-shrink: 0;
   padding-top: 0.25rem;
-}
-
-.advising-email-hint {
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  color: var(--text-muted);
+  min-width: 195px;
 }
 
 /* ==========================================================================

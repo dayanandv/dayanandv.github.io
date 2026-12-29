@@ -1,7 +1,7 @@
 /* ==========================================================================
    Dr. Dayanand V. — Academic Faculty Website Controller
    Handles: Theme toggle, ARIA tabs with URL hash sync, publication filtering,
-            BibTeX generation & modal, and clipboard utilities.
+            and BibTeX generation & modal.
    ========================================================================== */
 
 (function () {
@@ -28,7 +28,6 @@
   // DOM References
   const tabButtons = Array.from(document.querySelectorAll('[role="tab"]'));
   const tabPanels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
-  const pubTabCount = document.getElementById('pub-tab-count');
   const pubListEl = document.getElementById('pub-list');
   const pubStatusEl = document.getElementById('pub-status');
   const pubResetBtn = document.getElementById('pub-reset-btn');
@@ -39,7 +38,6 @@
   const modalBackdrop = document.getElementById('bibtex-modal');
   const modalTitle = document.getElementById('bibtex-modal-title');
   const modalCode = document.getElementById('bibtex-content');
-  const modalTodoHint = document.getElementById('bibtex-todo-hint');
   const modalCloseBtn = document.getElementById('bibtex-close-btn');
   const modalCopyBtn = document.getElementById('bibtex-copy-btn');
   const modalDownloadBtn = document.getElementById('bibtex-download-btn');
@@ -47,8 +45,6 @@
 
   const themeToggleBtn = document.getElementById('theme-toggle');
   const printCvBtn = document.getElementById('print-cv-btn');
-  const copyEmailBtn = document.getElementById('copy-email-btn');
-  const copyEmailStatus = document.getElementById('copy-email-status');
 
   /* ------------------------------------------------------------------------
      Theme Toggle
@@ -86,7 +82,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     Print CV & Email Copy
+     Print CV & Clipboard Helper
      ------------------------------------------------------------------------ */
   if (printCvBtn) {
     printCvBtn.addEventListener('click', function () {
@@ -107,25 +103,6 @@
     ta.select();
     document.execCommand('copy');
     document.body.removeChild(ta);
-  }
-
-  if (copyEmailBtn) {
-    copyEmailBtn.addEventListener('click', async function () {
-      const email = copyEmailBtn.getAttribute('data-copy');
-      if (!email) return;
-      try {
-        await copyText(email);
-        const orig = copyEmailBtn.textContent;
-        copyEmailBtn.textContent = 'Copied';
-        if (copyEmailStatus) copyEmailStatus.textContent = 'Email copied to clipboard.';
-        window.setTimeout(function () {
-          copyEmailBtn.textContent = orig;
-          if (copyEmailStatus) copyEmailStatus.textContent = '';
-        }, 1800);
-      } catch (e) {
-        if (copyEmailStatus) copyEmailStatus.textContent = 'Copy failed. Please copy manually.';
-      }
-    });
   }
 
   /* ------------------------------------------------------------------------
@@ -196,7 +173,7 @@
     activateTab(getTabFromHash(), { updateHash: false });
   });
 
-  // Inline cross-tab links (e.g., Overview -> Research)
+  // Inline cross-tab links
   document.querySelectorAll('[data-goto-tab]').forEach(function (el) {
     el.addEventListener('click', function (event) {
       event.preventDefault();
@@ -247,23 +224,6 @@
       opt.value = String(year);
       opt.textContent = String(year);
       pubYearSelect.appendChild(opt);
-    });
-  }
-
-  function updateTypeCounts(publications) {
-    const counts = { All: publications.length, Journal: 0, Conference: 0, Dataset: 0 };
-    publications.forEach(function (p) {
-      if (Object.prototype.hasOwnProperty.call(counts, p.type)) {
-        counts[p.type] += 1;
-      }
-    });
-
-    if (pubTabCount) pubTabCount.textContent = String(publications.length);
-
-    pubTypeButtons.forEach(function (btn) {
-      const type = btn.getAttribute('data-type');
-      const count = counts[type] || 0;
-      btn.textContent = type + ' (' + count + ')';
     });
   }
 
@@ -420,7 +380,6 @@
       });
 
       populateYearFilter(state.publications);
-      updateTypeCounts(state.publications);
       renderPublications();
     } catch (err) {
       if (pubStatusEl) {
@@ -476,14 +435,9 @@
   function buildBibtex(pub) {
     const entryType = pub.bibtexType || (pub.type === 'Conference' ? 'inproceedings' : pub.type === 'Dataset' ? 'misc' : 'article');
     const lines = ['@' + entryType + '{' + pub.id + ','];
+    const authorValue = (pub.authors && pub.authors.trim()) ? pub.authors.trim() : 'Dayanand V.';
 
-    if (pub.authors && pub.authors.trim()) {
-      lines.push('  author    = {' + pub.authors + '},');
-    } else {
-      lines.push('  % TODO: Add verified author list in data/publications.json');
-      lines.push('  author    = {Dayanand V.},');
-    }
-
+    lines.push('  author    = {' + authorValue + '},');
     lines.push('  title     = {{' + pub.title + '}},');
 
     if (entryType === 'article') {
@@ -502,8 +456,6 @@
 
     if (pub.doi) {
       lines.push('  doi       = {' + pub.doi + '}' + (pub.url ? ',' : ''));
-    } else {
-      lines.push('  % TODO: Add verified DOI in data/publications.json');
     }
 
     if (pub.url) {
@@ -530,9 +482,6 @@
     if (modalTitle) modalTitle.textContent = pub.title;
     if (modalCode) modalCode.textContent = bibtex;
     if (modalCopyStatus) modalCopyStatus.textContent = '';
-    if (modalTodoHint) {
-      modalTodoHint.hidden = Boolean(pub.doi && pub.authors);
-    }
 
     modalBackdrop.hidden = false;
     document.body.style.overflow = 'hidden';
@@ -625,4 +574,3 @@
   activateTab(initialTab, { updateHash: Boolean(window.location.hash) });
   loadPublications();
 })();
-

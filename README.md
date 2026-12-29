@@ -1,4 +1,4 @@
-# Academic Faculty Website — Dr. Dayanand V. (Dayanand Vinod)
+# Academic Faculty Website — Dr. Dayanand V.
 
 A fast, zero-build static academic faculty website built with semantic HTML5, modern CSS, and vanilla JavaScript. All asset paths are relative (`./`), so it deploys cleanly to both user (`https://<username>.github.io/`) and project (`https://<username>.github.io/<repo>/`) GitHub Pages URLs.
 
@@ -36,11 +36,11 @@ Then open `http://localhost:8000` in your browser.
    - Add a new object to the `"publications"` array — no HTML or JS edits are needed.
    - Populate `"authors"`, `"volume"`, `"issue"`, `"pages"`, `"doi"`, and `"url"` once verified (when `"doi"` is filled in, a `DOI ↗` button and BibTeX `doi` field appear automatically).
    - Remove the `"_todo"` note after verifying an entry.
-2. **Education dates, Current AY Courses, and Student Supervision** (`index.html`):
-   - Search for `TODO:` in `index.html` to fill in graduation years, current Academic Year courses taught, and supervised students.
+2. **Teaching & Student Supervision** (`index.html`):
+   - Search for `TODO:` in `index.html` to uncomment and fill in current Academic Year courses taught, supervised students, or your Ph.D. institution line.
 3. **Portrait photo & CV PDF** (`assets/` + `index.html`):
    - Place a square headshot at `assets/profile.jpg` and uncomment the `<img>` tag inside `.avatar` in `index.html`.
-   - Place your CV PDF at `assets/Dayanand_Vinod_CV.pdf` and replace the disabled CV `<span>` slot in `index.html` with the commented `<a>` link.
+   - Place your CV PDF at `assets/Dayanand_V_CV.pdf` and uncomment the CV link in `index.html`.
 4. **Adding future sections (Awards, Patents, Funded Projects):**
    - Empty tabs are intentionally omitted until verified entries are ready.
 
@@ -65,9 +65,8 @@ Then open `http://localhost:8000` in your browser.
 To keep your personal GitHub Pages site aligned with the official institutional profile at [amrita.edu/faculty/v-dayanand/](https://www.amrita.edu/faculty/v-dayanand/):
 
 - **Quarterly / Semester Checklist:**
-  - Verify designation, department title, and contact email match `amrita.edu/faculty/v-dayanand/`.
+  - Verify designation and department title match `amrita.edu/faculty/v-dayanand/`.
   - Add newly published papers/datasets to `data/publications.json` and submit the same bibliographic details to the university portal update cycle.
-  - Refresh the KPI snapshot (Citations, Since 2021, h-index, i10-index) and the **"As of …"** snapshot date in `index.html` (Hero KPI strip + Footer) whenever you update metrics from Google Scholar.
-  - Update the **Teaching (Current AY)** and **Student Supervision** sections in `index.html` at the start of each Odd/Even semester.
+  - Uncomment and update **Teaching (Current AY)** and **Student Supervision** in `index.html` whenever you want to publish semester teaching details.
   - Keep prior industry references generic unless you intentionally decide to expand them.
 
