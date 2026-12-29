@@ -1,72 +1,35 @@
 # Academic Faculty Website — Dr. Dayanand V.
 
-A fast, zero-build static academic faculty website built with semantic HTML5, modern CSS, and vanilla JavaScript. All asset paths are relative (`./`), so it deploys cleanly to both user (`https://<username>.github.io/`) and project (`https://<username>.github.io/<repo>/`) GitHub Pages URLs.
+Built on [`sbryngelson/academic-website-template`](https://github.com/sbryngelson/academic-website-template) (Jekyll + `jekyll-scholar`, warm editorial parchment palette with `#1a7a6d` deep teal accent, dark mode, and `Cmd+K` search) and deployed to [https://dayanandv.github.io/](https://dayanandv.github.io/).
 
-## Local Preview
+## Active Pages
+- **Home** (`/`) — Research overview, topic chips, selected publications, and updates sidebar
+- **About** (`/about/`) — Biography and Education & Background
+- **Publications** (`/publications/`) — Filterable journal articles, conference proceedings, datasets, and copyable BibTeX from `assets/ref.bib`
+- **Talks** (`/talks/`) — Driven by `_data/talks.yml`
+- **Research** (`/research/`) — Core research themes & prospective student/collaborator guidance
+- **Software** (`/software/`) — Driven by `_data/software.yml`
+- **Team** (`/team/`) — Principal investigator, advisees (`_data/team_members.yml`), and alumni (`_data/alumni.yml`)
+- **Teaching** (`/teaching/`) — Driven by `_data/teaching.yml`
 
-Because `js/app.js` fetches `data/publications.json`, preview the site using any local static HTTP server rather than opening `index.html` over `file://`:
+*(Blog posts and RSS feed are intentionally omitted.)*
 
-```bash
-python3 -m http.server 8000
-```
+## How to Update Content
+- **Add or verify publications (`assets/ref.bib`):** Add verified co-authors, volume/pages, and DOIs directly in `assets/ref.bib`. Add `selected={true}` to feature a paper on the Home page.
+- **Add courses, talks, students, awards, or grants:** Uncomment and fill in entries inside `_data/teaching.yml`, `_data/talks.yml`, `_data/team_members.yml`, `_data/alumni.yml`, `_data/awards.yml`, or `_data/grants.yml`.
+- **Add your portrait photo or CV PDF:**
+  - Place your portrait at `images/headshot.jpg` and set `photo: headshot.jpg` in `_config.yml`.
+  - Place your CV at `papers/cv.pdf` and set `cv: "papers/cv.pdf"` under `links:` in `_config.yml`.
+- **Privacy note:** `email` is intentionally left blank in `_config.yml` to prevent email scraping.
 
-Then open `http://localhost:8000` in your browser.
+## Deployment (GitHub Actions)
+This site uses `jekyll-scholar`, which requires **GitHub Actions** rather than GitHub's legacy branch builder:
+1. Ensure **Settings → Pages → Build and deployment → Source** is set to **GitHub Actions** at `https://github.com/dayanandv/dayanandv.github.io/settings/pages`.
+2. Every push to `main` automatically runs `.github/workflows/deploy.yml` to build the Jekyll site, rasterize favicons, and deploy to `https://dayanandv.github.io/`.
 
-## Project Structure
-
-```text
-.
-├── index.html                  # Semantic HTML5, ARIA tabs & modal, OpenGraph + JSON-LD Person schema
-├── css/
-│   ├── styles.css              # Minimalist Research Lab theme (light + dark mode)
-│   └── print.css               # Print-friendly single-document CV stylesheet
-├── js/
-│   └── app.js                  # Hash-synced ARIA tabs, publication filters, BibTeX modal
-├── data/
-│   └── publications.json       # Structured publication & dataset entries
-├── assets/                     # Drop profile.jpg and Dayanand_Vinod_CV.pdf here
-├── .nojekyll                   # Disables Jekyll processing on GitHub Pages
-└── .github/workflows/
-    └── deploy.yml              # Automated GitHub Pages deployment workflow
-```
-
-## Updating Content & Resolving `TODO` Slots
-
-1. **Add or update publications** (`data/publications.json`):
-   - Add a new object to the `"publications"` array — no HTML or JS edits are needed.
-   - Populate `"authors"`, `"volume"`, `"issue"`, `"pages"`, `"doi"`, and `"url"` once verified (when `"doi"` is filled in, a `DOI ↗` button and BibTeX `doi` field appear automatically).
-   - Remove the `"_todo"` note after verifying an entry.
-2. **Teaching & Student Supervision** (`index.html`):
-   - Search for `TODO:` in `index.html` to uncomment and fill in current Academic Year courses taught, supervised students, or your Ph.D. institution line.
-3. **Portrait photo & CV PDF** (`assets/` + `index.html`):
-   - Place a square headshot at `assets/profile.jpg` and uncomment the `<img>` tag inside `.avatar` in `index.html`.
-   - Place your CV PDF at `assets/Dayanand_V_CV.pdf` and uncomment the CV link in `index.html`.
-4. **Adding future sections (Awards, Patents, Funded Projects):**
-   - Empty tabs are intentionally omitted until verified entries are ready.
-
-## Deploying to GitHub Pages
-
-1. Push this repository to GitHub with `main` as the default branch.
-2. In your repository on GitHub, go to **Settings → Pages**.
-3. Under **Build and deployment → Source**, select **GitHub Actions**.
-4. Every push to `main` (or manual run via **Actions → Deploy Academic Website to GitHub Pages**) publishes automatically.
-
-### Custom Domain Setup (`CNAME`)
-
-1. Add a file named `CNAME` in the repository root containing only your domain name (for example, `dayanandvinod.com` or `faculty.example.edu`), with no protocol (`https://`) or trailing slash.
-2. Configure DNS at your registrar:
-   - **Apex domain (`example.com`):** Add `A` records pointing to GitHub Pages IPs (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`).
-   - **Subdomain (`www.example.com` or `web.example.edu`):** Add a `CNAME` record pointing to `<username>.github.io`.
-3. In **Settings → Pages → Custom domain**, enter the same domain and enable **Enforce HTTPS** once DNS verification completes.
-4. Update the OpenGraph `og:url` meta tag in `index.html` with your live domain.
+## Custom Domain (`CNAME`)
+Add a `CNAME` file in the repo root with your domain, configure DNS (`A` records for apex or `CNAME` to `dayanandv.github.io` for subdomains), and enable **Enforce HTTPS** in **Settings → Pages**.
 
 ## Keeping `amrita.edu/faculty/v-dayanand/` in Sync
-
-To keep your personal GitHub Pages site aligned with the official institutional profile at [amrita.edu/faculty/v-dayanand/](https://www.amrita.edu/faculty/v-dayanand/):
-
-- **Quarterly / Semester Checklist:**
-  - Verify designation and department title match `amrita.edu/faculty/v-dayanand/`.
-  - Add newly published papers/datasets to `data/publications.json` and submit the same bibliographic details to the university portal update cycle.
-  - Uncomment and update **Teaching (Current AY)** and **Student Supervision** in `index.html` whenever you want to publish semester teaching details.
-  - Keep prior industry references generic unless you intentionally decide to expand them.
-
+- Mirror new publications between `assets/ref.bib` and the official Amrita faculty directory.
+- Keep designation, department title, and generic prior industry wording aligned across both pages.

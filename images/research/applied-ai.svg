@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200" role="img" aria-label="Applied AI for Health and Ecology diagram">
+  <rect width="400" height="200" fill="#f0ece4"/>
+  <!-- Left: molecular graph ring (Health / Drug Discovery) -->
+  <g transform="translate(115, 100)">
+    <polygon points="0,-42 36,-21 36,21 0,42 -36,21 -36,-21" fill="#ffffff" stroke="#1a7a6d" stroke-width="2.2"/>
+    <line x1="36" y1="-21" x2="66" y2="-36" stroke="#1a7a6d" stroke-width="2"/>
+    <line x1="36" y1="21" x2="66" y2="36" stroke="#1a7a6d" stroke-width="2"/>
+    <circle cx="0" cy="-42" r="5.5" fill="#1a7a6d"/>
+    <circle cx="36" cy="-21" r="5.5" fill="#1a7a6d"/>
+    <circle cx="36" cy="21" r="5.5" fill="#1a7a6d"/>
+    <circle cx="0" cy="42" r="5.5" fill="#1a7a6d"/>
+    <circle cx="-36" cy="21" r="5.5" fill="#1a7a6d"/>
+    <circle cx="-36" cy="-21" r="5.5" fill="#1a7a6d"/>
+    <circle cx="66" cy="-36" r="5" fill="#2c2a25" fill-opacity="0.72"/>
+    <circle cx="66" cy="36" r="5" fill="#2c2a25" fill-opacity="0.72"/>
+  </g>
+  <!-- Divider -->
+  <line x1="215" y1="42" x2="215" y2="158" stroke="#e2ded6" stroke-width="2"/>
+  <!-- Right: layered vision / ecological surveillance frames -->
+  <rect x="242" y="48" width="108" height="72" rx="6" fill="#ffffff" stroke="#2c2a25" stroke-opacity="0.45" stroke-width="1.8"/>
+  <rect x="256" y="62" width="108" height="72" rx="6" fill="#ffffff" stroke="#1a7a6d" stroke-width="2.2"/>
+  <!-- Detection box corners -->
+  <g stroke="#1a7a6d" stroke-width="2.5" fill="none">
+    <path d="M278 88 L278 78 L288 78"/>
+    <path d="M332 78 L342 78 L342 88"/>
+    <path d="M278 110 L278 120 L288 120"/>
+    <path d="M332 120 L342 120 L342 110"/>
+  </g>
+  <circle cx="310" cy="99" r="9" fill="#1a7a6d" fill-opacity="0.22" stroke="#1a7a6d" stroke-width="1.8"/>
+  <circle cx="310" cy="99" r="3" fill="#1a7a6d"/>
+</svg>

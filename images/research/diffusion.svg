@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200" role="img" aria-label="Information Diffusion and Graph Dynamics diagram">
+  <rect width="400" height="200" fill="#f0ece4"/>
+  <!-- Propagation wave rings -->
+  <circle cx="120" cy="100" r="34" fill="none" stroke="#1a7a6d" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <circle cx="120" cy="100" r="64" fill="none" stroke="#1a7a6d" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <circle cx="120" cy="100" r="94" fill="none" stroke="#1a7a6d" stroke-opacity="0.12" stroke-width="1.5"/>
+  <!-- Graph edges -->
+  <g stroke="#5c5850" stroke-opacity="0.45" stroke-width="1.8">
+    <line x1="120" y1="100" x2="188" y2="62"/>
+    <line x1="120" y1="100" x2="196" y2="128"/>
+    <line x1="120" y1="100" x2="66" y2="68"/>
+    <line x1="120" y1="100" x2="74" y2="142"/>
+    <line x1="188" y1="62" x2="266" y2="54"/>
+    <line x1="188" y1="62" x2="254" y2="106"/>
+    <line x1="196" y1="128" x2="254" y2="106"/>
+    <line x1="196" y1="128" x2="274" y2="152"/>
+    <line x1="266" y1="54" x2="334" y2="86"/>
+    <line x1="254" y1="106" x2="334" y2="86"/>
+    <line x1="274" y1="152" x2="334" y2="86"/>
+    <line x1="254" y1="106" x2="324" y2="146"/>
+  </g>
+  <!-- Highlighted diffusion path -->
+  <g stroke="#1a7a6d" stroke-width="2.6">
+    <line x1="120" y1="100" x2="188" y2="62"/>
+    <line x1="188" y1="62" x2="254" y2="106"/>
+    <line x1="254" y1="106" x2="334" y2="86"/>
+  </g>
+  <!-- Nodes -->
+  <circle cx="120" cy="100" r="11" fill="#1a7a6d"/>
+  <circle cx="188" cy="62" r="8.5" fill="#1a7a6d"/>
+  <circle cx="254" cy="106" r="8.5" fill="#1a7a6d"/>
+  <circle cx="334" cy="86" r="7.5" fill="#1a7a6d"/>
+  <circle cx="66" cy="68" r="6.5" fill="#2c2a25" fill-opacity="0.72"/>
+  <circle cx="74" cy="142" r="6.5" fill="#2c2a25" fill-opacity="0.72"/>
+  <circle cx="196" cy="128" r="7" fill="#2c2a25" fill-opacity="0.72"/>
+  <circle cx="266" cy="54" r="6.5" fill="#2c2a25" fill-opacity="0.65"/>
+  <circle cx="274" cy="152" r="6.5" fill="#2c2a25" fill-opacity="0.65"/>
+  <circle cx="324" cy="146" r="6" fill="#2c2a25" fill-opacity="0.55"/>
+</svg>

@@ -1,0 +1,11 @@
+# Education and academic background displayed on the Home sidebar and About/Team pages.
+# Years are intentionally omitted per profile preference.
+- education:
+    - "Ph.D. in Computer Science and Engineering"
+    - "M.Tech in Computer Science and Engineering, Amrita Vishwa Vidyapeetham"
+    - "B.Tech in Computer Science and Engineering, Government Engineering College, Sreekrishnapuram"
+    - "Prior industry experience prior to transitioning to academia"
+  educationshort:
+    - "Ph.D., Computer Science & Engineering"
+    - "M.Tech, Amrita Vishwa Vidyapeetham"
+    - "B.Tech, GEC Sreekrishnapuram"
