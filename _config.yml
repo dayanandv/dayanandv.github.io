@@ -29,7 +29,7 @@ links:
 accent_color: "#1a7a6d"      # Deep editorial teal (light & dark variants derived automatically)
 dark_mode: true
 math: false
-description: "Academic webpage of Dr. Dayanand V., Assistant Professor (Sr. Grd.), Department of Computer Science and Engineering, Amrita School of Computing, Coimbatore (Amrita Vishwa Vidyapeetham)."
+description: "Academic webpage of Dr. Dayanand V., Assistant Professor (Sr. Grd.), Department of Computer Science and Engineering, Amrita School of Computing, Coimbatore (Amrita Vishwa Vidyapeetham). Research in Complex Networks Analysis, Network Motifs, and Deep Learning on Graphs (GNNs)."
 
 # Filled automatically by .github/workflows/deploy.yml from GitHub Pages settings
 url: "https://dayanandv.github.io"

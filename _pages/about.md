@@ -29,9 +29,9 @@ permalink: /about/
 </div>
 
 <div class="section-card">
-<h2>Biography</h2>
-<p>Dr. Dayanand V. is an Assistant Professor (Sr. Grd.) in the Department of Computer Science and Engineering at the Amrita School of Computing, Coimbatore (Amrita Vishwa Vidyapeetham). His research spans social network analysis, network science, graph analytics, deep learning on graphs, and machine learning — with particular focus on information diffusion in dynamic social networks, graph-based adversarial security analytics, and applied AI for health and ecology.</p>
-<p>He also brings prior industry experience into classroom instruction, systems-oriented research, and advising undergraduate and postgraduate students.</p>
+<h2>Profile Summary</h2>
+<p>Assistant Professor (Sr. Grd.) in the Department of Computer Science and Engineering at the Amrita School of Computing, Coimbatore (Amrita Vishwa Vidyapeetham). Research centers on complex networks analysis and deep learning on graphs (GNNs and related variants), encompassing network science, network motifs, graph analytics, and machine learning — building on doctoral work in social network analysis and extending to interdisciplinary applications across security, healthcare, socio-economic systems, and ecological monitoring.</p>
+<p>Prior industry experience complements classroom instruction, systems-oriented research, and advising undergraduate and postgraduate students.</p>
 </div>
 
 {% if site.data.pi[0].education %}

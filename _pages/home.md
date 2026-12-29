@@ -8,14 +8,15 @@ permalink: /
 <p class="home-hero-sub">{{ site.title }} · Department of Computer Science and Engineering, Amrita School of Computing, Coimbatore (Amrita Vishwa Vidyapeetham)</p>
 
 <div class="chip-container" markdown="0">
-<a href="{{ '/research/' | relative_url }}" class="chip">Social Network Analysis</a>
+<a href="{{ '/research/' | relative_url }}" class="chip">Complex Networks Analysis</a>
+<a href="{{ '/research/' | relative_url }}" class="chip">Deep Learning on Graphs (GNNs)</a>
+<a href="{{ '/research/' | relative_url }}" class="chip">Network Motifs</a>
 <a href="{{ '/research/' | relative_url }}" class="chip">Network Science</a>
 <a href="{{ '/research/' | relative_url }}" class="chip">Graph Analytics</a>
-<a href="{{ '/research/' | relative_url }}" class="chip">Deep Learning on Graphs</a>
 <a href="{{ '/research/' | relative_url }}" class="chip">Machine Learning</a>
 </div>
 
-My research investigates the structure, evolution, and dynamics of complex networks — combining network science, data-driven dynamical systems, and graph representation learning to model information diffusion in dynamic social networks, strengthen graph-based adversarial security analytics, and build applied AI systems for healthcare and ecological monitoring.
+Research focuses on **complex networks analysis** and **deep learning models for graphs** — including Graph Neural Networks (GNNs) and their temporal, higher-order, and dynamical variants. Grounded in network science and graph analytics, the work investigates **network motifs**, structural evolution, network dynamics, and representation learning on complex systems, with applications spanning security, healthcare, socio-economic networks, and ecological monitoring.
 
 {% capture selected %}{% bibliography --query @*[selected=true] %}{% endcapture %}
 {% if selected contains "pub-entry" %}
@@ -27,6 +28,6 @@ My research investigates the structure, evolution, and dynamics of complex netwo
 </div>
 {% endif %}
 
-## About
+## Background
 
-Dr. Dayanand V. is an Assistant Professor (Sr. Grd.) in the Department of Computer Science and Engineering at the Amrita School of Computing, Coimbatore (Amrita Vishwa Vidyapeetham). He holds a Ph.D. and an M.Tech in Computer Science and Engineering from Amrita Vishwa Vidyapeetham, and a B.Tech in Computer Science and Engineering from Government Engineering College, Sreekrishnapuram. Alongside his academic career, he brings prior industry experience to teaching, research, and student mentorship.
+Assistant Professor (Sr. Grd.) in the Department of Computer Science and Engineering at the Amrita School of Computing, Coimbatore (Amrita Vishwa Vidyapeetham). Academic training includes a Ph.D. and an M.Tech in Computer Science and Engineering from Amrita Vishwa Vidyapeetham, and a B.Tech in Computer Science and Engineering from Government Engineering College, Sreekrishnapuram, alongside prior industry experience before transitioning to academia.
