@@ -1,0 +1,203 @@
+/* ==========================================================================
+   Print-Friendly Academic CV Stylesheet
+   Expands all tabs into a clean, single-document printable faculty CV.
+   ========================================================================== */
+
+@page {
+  margin: 14mm 15mm;
+}
+
+:root,
+:root[data-theme="dark"] {
+  --bg: #ffffff !important;
+  --surface: #ffffff !important;
+  --surface-subtle: #f8fafc !important;
+  --border: #cbd5e1 !important;
+  --border-strong: #94a3b8 !important;
+  --text-primary: #0f172a !important;
+  --text-secondary: #1e293b !important;
+  --text-muted: #475569 !important;
+  --accent: #0f172a !important;
+  --accent-link: #0f172a !important;
+}
+
+body {
+  background: #ffffff !important;
+  color: #1e293b !important;
+  font-size: 10pt;
+  line-height: 1.45;
+}
+
+.no-print,
+.skip-link,
+.modal-backdrop {
+  display: none !important;
+}
+
+.container {
+  max-width: none;
+  padding-inline: 0;
+}
+
+/* Header & Hero */
+.hero {
+  padding: 0 0 10pt;
+}
+
+.hero-card {
+  border: none;
+  border-bottom: 1.5pt solid #0f172a;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.hero-main {
+  padding: 0 0 10pt;
+  gap: 12pt;
+}
+
+.avatar {
+  width: 58pt;
+  height: 58pt;
+  box-shadow: none;
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+.avatar-monogram {
+  font-size: 16pt;
+}
+
+.name-row h1 {
+  font-size: 18pt;
+}
+
+.alt-name {
+  font-size: 11pt;
+}
+
+.role {
+  color: #0f172a !important;
+  font-size: 10.5pt;
+}
+
+.tag-list li {
+  border: 0.75pt solid #94a3b8;
+  background: transparent;
+  color: #0f172a;
+  padding: 1pt 5pt;
+  font-size: 8.5pt;
+}
+
+.kpi-strip {
+  background: transparent;
+  border-top: 0.75pt solid #cbd5e1;
+  padding: 6pt 0 2pt;
+}
+
+.kpi-value {
+  font-size: 11pt;
+}
+
+/* Expand all tabs cleanly for CV print */
+.workspace {
+  padding: 6pt 0 0;
+}
+
+.tab-panel,
+.tab-panel[hidden] {
+  display: block !important;
+  margin-bottom: 14pt;
+}
+
+.print-section-heading {
+  display: block !important;
+  font-size: 12.5pt;
+  border-bottom: 1pt solid #94a3b8;
+  padding-bottom: 3pt;
+  margin-bottom: 8pt;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.section-header-row {
+  border-bottom: 1pt solid #94a3b8;
+  padding-bottom: 3pt;
+  margin-bottom: 8pt;
+}
+
+.section-title {
+  font-size: 12.5pt;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.section-subtitle {
+  display: none;
+}
+
+.overview-grid,
+.research-grid {
+  display: block;
+}
+
+.card,
+.pub-card {
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0 0 8pt;
+  break-inside: avoid;
+}
+
+.overview-primary,
+.overview-secondary {
+  gap: 8pt;
+  margin-bottom: 8pt;
+}
+
+.pub-list {
+  gap: 6pt;
+}
+
+.pub-card {
+  border-bottom: 0.5pt solid #e2e8f0;
+  padding-bottom: 6pt;
+}
+
+.pub-actions {
+  display: none !important;
+}
+
+.pub-type-badge,
+.pub-year,
+.research-badge,
+.meta-pill {
+  border: 0.5pt solid #94a3b8;
+  background: transparent !important;
+  color: #1e293b !important;
+}
+
+.placeholder-slot {
+  background: transparent;
+  padding: 6pt 8pt;
+}
+
+.advising-card {
+  border-left: none;
+  padding-top: 4pt;
+}
+
+a[href^="http"]::after {
+  content: " (" attr(href) ")";
+  font-size: 8pt;
+  color: #475569;
+  word-break: break-all;
+}
+
+.site-footer {
+  border-top: 0.75pt solid #94a3b8;
+  padding: 8pt 0 0;
+  margin-top: 10pt;
+}
+
