@@ -13,7 +13,9 @@ permalink: /about/
 <h2 class="pi-name">{{ site.name }}</h2>
 <p style="font-style: italic; color: var(--text-secondary);">{{ site.title }}, {{ site.institution }}</p>
 {% if site.email_masked and site.email_masked != "" %}
-<p style="font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; color: var(--text-muted); margin-bottom: var(--space-3);">{% include icon.html name="envelope" %} {{ site.email_masked }}</p>
+<p style="font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; color: var(--text-muted); margin-bottom: var(--space-3); line-height: 1.6;">
+{% include icon.html name="envelope" %} {{ site.email_masked }}{% if site.email_research_masked and site.email_research_masked != "" %}<br>{% include icon.html name="envelope" %} {{ site.email_research_masked }}{% endif %}
+</p>
 {% endif %}
 <div class="pi-links">
 {% if site.email and site.email != "" %}<a href="mailto:{{ site.email }}" class="icon-link" title="Email" aria-label="Email">{% include icon.html name="envelope" %}</a>{% endif %}

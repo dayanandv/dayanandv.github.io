@@ -53,7 +53,7 @@ permalink: /research/
 </ul>
 
 <h3>How to Contact &amp; What to Include</h3>
-<p>Inquiries may be sent to <code>{{ site.email_masked }}</code> with the subject line <code>[Research Inquiry] &lt;Program / Role&gt; – &lt;Research Topic&gt;</code>:</p>
+<p>Inquiries may be sent to <code>{{ site.email_masked }}</code> or <code>{{ site.email_research_masked }}</code> with the subject line <code>[Research Inquiry] &lt;Program / Role&gt; – &lt;Research Topic&gt;</code>:</p>
 <ul>
 <li><strong>Students:</strong> Attach a brief CV and include program/semester, relevant coursework, links to GitHub or prior projects (if any), and a short paragraph (3–5 sentences) noting which research direction or recent publication is of interest.</li>
 <li><strong>Collaborators:</strong> Share a concise problem overview, network/dataset or methodological context, and proposed scope of collaboration.</li>

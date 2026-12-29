@@ -8,6 +8,7 @@ institution: "Department of Computer Science and Engineering, Amrita School of C
 # display masked contact address via email_masked instead.
 email: ""
 email_masked: "v_dayanand at cb dot amrita dot edu"
+email_research_masked: "dayanand dot research at gmail dot com"
 photo: headshot.jpg
 
 # ============================================================
