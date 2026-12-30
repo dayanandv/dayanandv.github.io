@@ -1,10 +1,32 @@
 # Invited and contributed talks shown on /talks/.
-# Uncomment and fill in entries as you add talks:
-#
-# - title: "Talk Title"
-#   venue: "Conference or Institution Name"
-#   date: "Month Year"
-#   type: invited   # or contributed
-#   slides: ""
-#   video: ""
-[]
+
+- title: "Graph Representation for Problem Solving"
+  event: "Faculty Development Program (FDP) on Computational Problem Solving"
+  location: "Amrita Vishwa Vidyapeetham, Coimbatore"
+  date: "July 2024"
+  year: 2024
+  type: invited
+  description: >-
+    An exploration of how real-world computational
+    problems can be modeled as graphs through appropriate choices of vertices,
+    edges, and memory representations—comparing adjacency matrices, adjacency
+    lists, and edge lists across time and space trade-offs. It covers graph
+    problem decomposition, algorithm selection and validation (BFS, DFS,
+    shortest paths, and minimum spanning trees), and hands-on classroom
+    demonstrations using NetworkX, VisuAlgo, and Gephi across maze solving,
+    social networks, and web crawling.
+
+- title: "Introduction to Competitive Programming"
+  event: "Invited Lecture"
+  location: "Sri Ramakrishna Institute of Technology (SRIT), Coimbatore"
+  date: "August 26, 2019"
+  year: 2019
+  type: invited
+  description: >-
+    Introduction to the structure and methodology of
+    competitive programming, covering online judge workflows, strict
+    input/output formatting, verdict diagnostics (time and memory limits), and
+    boundary test-case design. It also outlines a learning roadmap across core
+    data structures, graph and greedy algorithms, foundational mathematics, and
+    dynamic programming—contrasting plain recursion with memoization and
+    tabulation—to build algorithmic problem-solving skills.

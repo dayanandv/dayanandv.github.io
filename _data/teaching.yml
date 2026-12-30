@@ -6,7 +6,7 @@
   term: "2024–2027"
   role: "Course Mentor & Lecturer"
 
-- course: "23CSE101 / 23CSE100"
+- course: "23CSE101"
   title: "Computational Problem Solving"
   term: "2023–2027"
   role: "Course Mentor & Lecturer"
@@ -14,7 +14,7 @@
 - course: "23CSE353"
   title: "Data Visualization"
   term: "2025–2026"
-  role: "Lecturer"
+  role: "Course Mentor & Lecturer"
 
 - course: "23CSE205 / 23CSE285"
   title: "Digital Electronics"
