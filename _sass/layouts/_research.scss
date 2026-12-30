@@ -1,11 +1,22 @@
 // =============================================================
-// Research page — card grid
+// Research page — two-tier core pillars + application domains
 // =============================================================
 
 .research-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: var(--space-6);
+}
+
+.research-core-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-6);
+  margin-top: var(--space-4);
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+  }
 }
 
 .research-card {
@@ -42,16 +53,78 @@
 
   .research-title {
     font-family: 'Source Serif 4', Georgia, serif;
-    font-size: 1.125rem;
+    font-size: 1.2rem;
     font-weight: 700;
     margin-top: 0;
-    margin-bottom: var(--space-2);
+    margin-bottom: var(--space-3);
     &::after { display: none; }
   }
 
   .research-desc {
-    font-size: 0.875rem;
+    font-size: 0.9375rem;
     color: var(--text-secondary);
     line-height: 1.7;
+    margin-bottom: 0;
+  }
+}
+
+.research-section-heading {
+  font-size: 1.375rem;
+  margin-top: var(--space-10);
+  margin-bottom: var(--space-2);
+}
+
+.research-section-sub {
+  font-size: 0.9375rem;
+  color: var(--text-muted);
+  margin-bottom: var(--space-6);
+  max-width: none;
+}
+
+.domain-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+
+  @media (max-width: 720px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.domain-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-lg);
+  padding: 1.2rem 1.35rem;
+  box-shadow: var(--shadow-sm);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-base), transform var(--transition-base);
+
+  &:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+  }
+
+  .domain-title {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin: 0 0 var(--space-2);
+    &::after { display: none; }
+  }
+
+  .domain-desc {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.65;
+    margin: 0;
+    max-width: none;
+
+    @media (min-width: 641px) {
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
+    }
   }
 }

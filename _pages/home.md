@@ -11,12 +11,14 @@ permalink: /
 <a href="{{ '/research/' | relative_url }}" class="chip">Complex Networks Analysis</a>
 <a href="{{ '/research/' | relative_url }}" class="chip">Deep Learning on Graphs (GNNs)</a>
 <a href="{{ '/research/' | relative_url }}" class="chip">Network Motifs</a>
+<a href="{{ '/research/' | relative_url }}" class="chip">Hypergraphs</a>
+<a href="{{ '/research/' | relative_url }}" class="chip">Graph-RAG</a>
 <a href="{{ '/research/' | relative_url }}" class="chip">Network Science</a>
 <a href="{{ '/research/' | relative_url }}" class="chip">Graph Analytics</a>
 <a href="{{ '/research/' | relative_url }}" class="chip">Machine Learning</a>
 </div>
 
-Research focuses on **complex networks analysis** and **deep learning models for graphs** — including Graph Neural Networks (GNNs) and their temporal, higher-order, and dynamical variants. Grounded in network science and graph analytics, the work investigates **network motifs**, structural evolution, network dynamics, and representation learning on complex systems, with applications spanning security, healthcare, socio-economic networks, and ecological monitoring.
+Research focuses on **complex networks analysis** and **deep learning models for graphs** — including Graph Neural Networks (GNNs), hypergraphs, Graph-RAG, and temporal, higher-order, and dynamical variants. Grounded in network science and graph analytics, the work investigates **network motifs**, structural evolution, network dynamics, and representation learning on complex systems, with downstream applications across finance, biomedical graphs, scholarly and educational networks, gastronomy, cultural networks, and security.
 
 {% capture selected %}{% bibliography --query @*[selected=true] %}{% endcapture %}
 {% if selected contains "pub-entry" %}
