@@ -66,22 +66,22 @@ permalink: /research/
 
 </div>
 
-<div class="section-card" style="margin-top: var(--space-10);">
+<div class="section-card" id="join-collaborate" style="margin-top: var(--space-6);">
 <h2>Join &amp; Collaborate</h2>
 <p>Inquiries and collaboration requests are welcome from motivated students and researchers interested in <strong>complex networks analysis</strong> and <strong>deep learning on graphs (GNNs, hypergraphs, and Graph-RAG)</strong> — encompassing network science, network motifs, graph analytics, temporal and higher-order networks, and machine learning on relational data. Interdisciplinary collaborations applying graph-based methods to downstream domains are also welcome.</p>
 
 <h3>Who Can Reach Out</h3>
 <ul>
-<li><strong>Students:</strong> Capstone projects, thesis advising, research electives, or independent study in complex networks and graph deep learning.</li>
+<li><strong>Students:</strong> Capstone projects, thesis advising, research electives, or independent study in complex networks, graph deep learning, and their applications.</li>
 <li><strong>Prospective Ph.D. Scholars:</strong> Candidates interested in doctoral research in the Department of Computer Science and Engineering, Amrita School of Computing, Coimbatore.</li>
-<li><strong>Academic &amp; Interdisciplinary Collaborators:</strong> Researchers working on foundational network science, network motifs, GNN methodology, or domain problems naturally modeled as complex networks.</li>
+<li><strong>Academic &amp; Interdisciplinary Collaborators:</strong> Researchers working on foundational network science, network motifs, GNN methodology and explainability, or domain problems naturally modeled as complex networks.</li>
 </ul>
 
 <h3>Recommended Background &amp; Tool Familiarity (Students)</h3>
 <ul>
-<li><strong>Core Stack:</strong> Python, NumPy / Pandas, Git</li>
-<li><strong>Graphs &amp; Deep Learning:</strong> PyTorch, PyTorch Geometric (PyG), NetworkX <em>(experience with scikit-learn, igraph, or LaTeX is a plus)</em></li>
-<li><strong>Foundations:</strong> Data structures &amp; algorithms, linear algebra, probability, and readiness to read and reproduce peer-reviewed research papers</li>
+<li><strong>Core Stack:</strong> Python, Git, LaTeX</li>
+<li><strong>Graphs &amp; Deep Learning:</strong> PyTorch, PyTorch Geometric (PyG), NetworkX, Gephi</li>
+<li><strong>Foundations:</strong> Data structures &amp; algorithms, linear algebra, network analysis fundamentals, and readiness to read and reproduce peer-reviewed research papers</li>
 </ul>
 
 <h3>How to Contact &amp; What to Include</h3>
