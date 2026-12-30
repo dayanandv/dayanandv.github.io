@@ -72,7 +72,7 @@ permalink: /research/
 
 <h3>Who Can Reach Out</h3>
 <ul>
-<li><strong>Amrita Students (B.Tech &amp; M.Tech):</strong> Capstone projects, thesis advising, research electives, or independent study in complex networks and graph deep learning.</li>
+<li><strong>Students:</strong> Capstone projects, thesis advising, research electives, or independent study in complex networks and graph deep learning.</li>
 <li><strong>Prospective Ph.D. Scholars:</strong> Candidates interested in doctoral research in the Department of Computer Science and Engineering, Amrita School of Computing, Coimbatore.</li>
 <li><strong>Academic &amp; Interdisciplinary Collaborators:</strong> Researchers working on foundational network science, network motifs, GNN methodology, or domain problems naturally modeled as complex networks.</li>
 </ul>

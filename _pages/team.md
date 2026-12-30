@@ -79,7 +79,7 @@ permalink: /team/
 
 <div class="section-card" style="margin-top: var(--space-6);">
 <h2>Join &amp; Collaborate</h2>
-<p>Inquiries and collaboration requests are welcome from motivated students and researchers interested in <strong>complex networks analysis</strong> and <strong>deep learning on graphs (GNNs and variants)</strong> — encompassing network science, network motifs, graph analytics, temporal and higher-order networks, and machine learning on relational data. Interdisciplinary collaborations applying graph-based methods to downstream domains are also welcome.</p>
+<p>Inquiries and collaboration requests are welcome from motivated students and researchers interested in <strong>complex networks analysis</strong> and <strong>deep learning on graphs (GNNs, hypergraphs, and Graph-RAG)</strong> — encompassing network science, network motifs, graph analytics, temporal and higher-order networks, and machine learning on relational data. Interdisciplinary collaborations applying graph-based methods to downstream domains are also welcome.</p>
 
 <h3>Who Can Reach Out</h3>
 <ul>
