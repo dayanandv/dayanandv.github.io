@@ -15,7 +15,6 @@
         {% if site.email_research_masked and site.email_research_masked != "" %}<span>{% include icon.html name="envelope" %} {{ site.email_research_masked }}</span><br>{% endif %}
         {% if site.links.amrita and site.links.amrita != "" %}<a href="{{ site.links.amrita }}" target="_blank" rel="noopener noreferrer">{% include icon.html name="house" %} University Profile</a><br>{% endif %}
         {% if site.links.linkedin and site.links.linkedin != "" %}<a href="{{ site.links.linkedin }}" target="_blank" rel="noopener noreferrer">{% include icon.html name="linkedin" %} LinkedIn</a><br>{% endif %}
-        {% if site.links.github and site.links.github != "" %}<a href="{{ site.links.github }}" target="_blank" rel="noopener noreferrer">{% include icon.html name="github" %} GitHub</a><br>{% endif %}
       </p>
     </div>
     <div>
@@ -23,13 +22,14 @@
       <p>
         {% if site.links.google_scholar and site.links.google_scholar != "" %}<a href="{{ site.links.google_scholar }}" target="_blank" rel="noopener noreferrer">{% include icon.html name="google-scholar" %} Google Scholar</a><br>{% endif %}
         {% if site.links.researchgate and site.links.researchgate != "" %}<a href="{{ site.links.researchgate }}" target="_blank" rel="noopener noreferrer">{% include icon.html name="researchgate" %} ResearchGate</a><br>{% endif %}
-        <a href="https://github.com/sbryngelson/academic-website-template" target="_blank" rel="noopener noreferrer">{% include icon.html name="github" %} Built with academic-website-template</a>
+        {% if site.links.github and site.links.github != "" %}<a href="{{ site.links.github }}" target="_blank" rel="noopener noreferrer">{% include icon.html name="github" %} GitHub</a><br>{% endif %}
       </p>
     </div>
   </div>
   <div class="footer-grid">
     <div class="footer-copyright" style="grid-column: 1 / -1;">
-      &copy; {{ "now" | date: "%Y" }} {{ site.name | escape }}
+      &copy; {{ "now" | date: "%Y" }} {{ site.name | escape }} &middot;
+      <a href="https://github.com/sbryngelson/academic-website-template" target="_blank" rel="noopener noreferrer">Built with academic-website-template</a>
     </div>
   </div>
 </footer>

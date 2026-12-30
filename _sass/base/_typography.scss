@@ -49,6 +49,24 @@ li {
   max-width: 65ch;
 }
 
+// Allow full-width, cleanly justified prose inside main content blocks
+.home-content > p,
+.research-desc,
+.pub-entry p,
+.fade-in-section > p.text-muted {
+  max-width: none;
+}
+
+@media (min-width: 641px) {
+  .home-content > p:not(.home-hero-sub),
+  .research-desc,
+  .pub-entry p {
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+  }
+}
+
 strong, b {
   color: var(--text-primary);
 }
