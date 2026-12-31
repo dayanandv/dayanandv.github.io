@@ -1,14 +1,12 @@
 // =============================================================
-// Typography — Source Serif + DM Sans
+// Typography — Source Serif 4 (editorial serif) + Native UI Sans for compact chrome
 // =============================================================
 // Fonts are self-hosted; see _fonts.scss.
-// Source Serif 4: elegant variable-weight serif for headings
-// DM Sans: clean geometric sans for body with personality
+// Source Serif 4: optical variable-weight serif for headings and body prose
 
 body {
-  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI',
-    Roboto, sans-serif;
-  font-size: 1rem;
+  font-family: 'Source Serif 4', 'Georgia', 'Times New Roman', serif;
+  font-size: 1.03125rem;
   line-height: 1.75;
   font-optical-sizing: auto;
 }
