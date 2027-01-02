@@ -1,4 +1,4 @@
-# Academic Faculty Website — Dr. Dayanand V.
+# Academic Faculty Website — Dayanand Vinod
 
 Built on [`sbryngelson/academic-website-template`](https://github.com/sbryngelson/academic-website-template) (Jekyll + `jekyll-scholar`, warm editorial parchment palette with `#1a7a6d` deep teal accent, dark mode, and `Cmd+K` search) and deployed to [https://dayanandv.github.io/](https://dayanandv.github.io/).
 
